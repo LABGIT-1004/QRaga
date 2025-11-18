@@ -1,0 +1,12 @@
+google-generativeai==0.8.3                # Use an older version if needed for compatibility
+langchain==0.0.329            # Specify a compatible version for your setup
+PyMuPDF==1.21.1               # Compatible with PDF handling
+faiss-cpu==1.9.0.post1              # Version compatible with CPU-based FAISS
+numpy==1.25.2                 # Commonly stable version for ML projects
+pandas==1.5.2                 # Use a stable version
+streamlit==1.37.0           # Latest stable version as of writing
+watchdog==2.1.9               # Compatibility for file watching
+python-dotenv==0.21.0         # For environment variable handling
+pytest==7.1.2                 # Testing framework
+sentence-transformers==2.7.0           # Ensure it’s compatible with your version of langchain
+tiktoken==0.3.0               # Latest compatible version for OpenAI embeddings
